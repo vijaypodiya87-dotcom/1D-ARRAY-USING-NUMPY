@@ -1,13 +1,24 @@
+```python
 import numpy as np
 
-a = np.array([10, 20, 30, 40, 50])
+a = np.array([10, 30, 40, 50, 100])
+print("Array:", a)
 
-print("One Dimensional Array:", a)
+b = np.linspace(1, 10, 6)
+print("Linspace:", b)
 
-print("Element at Index 2:", a[2])
+c = np.arange(10)
+print("Arange:", c)
 
-print("Elements from Index 1 to 3:", a[1:4])
 
-print("First Three Elements:", a[:3])
+e = np.arange(10, 1, -1)
+print("Arange with step:", e)
 
-print("Last Two Elements:", a[-2:])
+f = np.zeros(5)
+print("Zeros:", f)
+
+
+print("First three elements:", a[0:3])
+print("Elements from index 2:", a[2:])
+
+print("Sorted array:", np.sort(a))
